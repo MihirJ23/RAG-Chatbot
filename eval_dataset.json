@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What are the minimum age requirements to serve as a Representative, Senator, and President?",
+    "ground_truth": "A Representative must be at least 25 years old. A Senator must be at least 30 years old. The President must be at least 35 years old."
+  },
+  {
+    "question": "How many states must ratify a constitutional amendment for it to be adopted?",
+    "ground_truth": "Three fourths of the states must ratify a constitutional amendment for it to become part of the Constitution. Amendments can be proposed by two thirds of both Houses of Congress, or by a convention called by two thirds of the state legislatures."
+  },
+  {
+    "question": "What does the First Amendment protect?",
+    "ground_truth": "The First Amendment protects freedom of religion (both the free exercise of religion and prohibiting Congress from establishing a religion), freedom of speech, freedom of the press, the right of the people to peaceably assemble, and the right to petition the Government for a redress of grievances."
+  },
+  {
+    "question": "Which branch of government has the sole power of impeachment, and which has the sole power to try impeachments?",
+    "ground_truth": "The House of Representatives has the sole power of impeachment (bringing charges). The Senate has the sole power to try all impeachments. When the President is tried, the Chief Justice presides, and conviction requires a two-thirds majority of the Senate."
+  },
+  {
+    "question": "What rights does the Fifth Amendment guarantee to persons accused of crimes?",
+    "ground_truth": "The Fifth Amendment states that no person shall be held to answer for a capital or infamous crime without a grand jury indictment, shall not be tried twice for the same offense (double jeopardy), cannot be compelled to be a witness against themselves, cannot be deprived of life, liberty, or property without due process of law, and that private property cannot be taken for public use without just compensation."
+  },
+  {
+    "question": "What is the Supremacy Clause and where is it found?",
+    "ground_truth": "The Supremacy Clause is found in Article VI. It states that the Constitution, the Laws of the United States made in pursuance thereof, and all treaties made under the authority of the United States shall be the supreme Law of the Land, and that judges in every state shall be bound thereby, regardless of anything in state constitutions or laws to the contrary."
+  },
+  {
+    "question": "How does a bill become a law if the President vetoes it?",
+    "ground_truth": "If the President vetoes a bill, Congress can override the veto if two thirds of each House (both the House of Representatives and the Senate) vote to pass the bill again. The bill then becomes law without the President's signature."
+  },
+  {
+    "question": "What are the qualifications to be President?",
+    "ground_truth": "To be eligible for the presidency, a person must be a natural born citizen of the United States (or a citizen at the time the Constitution was adopted), must be at least 35 years old, and must have been a resident within the United States for at least 14 years. Additionally, under the 22nd Amendment, no person may be elected President more than twice."
+  },
+  {
+    "question": "What does the Tenth Amendment say?",
+    "ground_truth": "The Tenth Amendment states that the powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people. This amendment reinforces the principle of federalism by limiting federal power to that which is expressly granted."
+  },
+  {
+    "question": "Which amendment abolished slavery?",
+    "ground_truth": "The Thirteenth Amendment, ratified on December 6, 1865, abolished slavery and involuntary servitude in the United States, except as punishment for a crime for which the party has been duly convicted. It also gave Congress the power to enforce the amendment through appropriate legislation."
+  },
+  {
+    "question": "What is the process for the President to appoint Supreme Court justices?",
+    "ground_truth": "Under Article II, Section 2, the President has the power to nominate judges of the Supreme Court, but the appointment requires the advice and consent of the Senate. Supreme Court justices hold their offices during good behavior, meaning they serve for life unless impeached and removed."
+  },
+  {
+    "question": "What does the Fourth Amendment protect against?",
+    "ground_truth": "The Fourth Amendment protects the right of the people to be secure in their persons, houses, papers, and effects against unreasonable searches and seizures. It requires that warrants be issued only upon probable cause, supported by oath or affirmation, and must specifically describe the place to be searched and the persons or things to be seized."
+  },
+  {
+    "question": "How are seats in the House of Representatives apportioned among states?",
+    "ground_truth": "Seats in the House of Representatives are apportioned among the states according to their respective populations, as determined by a census conducted every ten years. Each state is guaranteed at least one representative. The total number of representatives cannot exceed one for every thirty thousand persons."
+  },
+  {
+    "question": "What did the Nineteenth Amendment establish?",
+    "ground_truth": "The Nineteenth Amendment, ratified on August 18, 1920, established that the right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of sex. This granted women the constitutional right to vote."
+  },
+  {
+    "question": "What is the role of the Vice President in the Senate?",
+    "ground_truth": "The Vice President of the United States serves as the President of the Senate, but only has a vote in the case of a tie. The Senate also elects a President pro tempore to preside in the absence of the Vice President, or when the Vice President is exercising the Office of President."
+  },
+  {
+    "question": "Under what circumstances can the writ of habeas corpus be suspended?",
+    "ground_truth": "According to Article I, Section 9 of the Constitution, the privilege of the writ of habeas corpus shall not be suspended, unless when in cases of rebellion or invasion the public safety may require it. This is one of the few individual rights protections included in the original Constitution before the Bill of Rights was added."
+  },
+  {
+    "question": "What does the Equal Protection Clause require, and which amendment contains it?",
+    "ground_truth": "The Equal Protection Clause is found in Section 1 of the Fourteenth Amendment, ratified in 1868. It states that no State shall deny to any person within its jurisdiction the equal protection of the laws. This clause has been the constitutional basis for many civil rights protections and prohibits states from treating people differently under the law based on protected characteristics."
+  },
+  {
+    "question": "How is the President of the United States elected?",
+    "ground_truth": "The President is elected through the Electoral College system. Each state appoints a number of electors equal to its total number of Senators and Representatives in Congress. Electors vote for President and Vice President. Under the Twelfth Amendment, the person receiving a majority of electoral votes becomes President. If no candidate receives a majority, the House of Representatives chooses the President, with each state delegation having one vote."
+  },
+  {
+    "question": "What does the Eighth Amendment prohibit?",
+    "ground_truth": "The Eighth Amendment prohibits the requirement of excessive bail, the imposition of excessive fines, and the infliction of cruel and unusual punishments. This amendment places limits on the government's power to punish individuals in ways deemed disproportionate or inhumane."
+  },
+  {
+    "question": "What powers does Article I Section 8 explicitly grant to Congress?",
+    "ground_truth": "Article I Section 8 grants Congress numerous enumerated powers, including: laying and collecting taxes; borrowing money; regulating commerce with foreign nations and among states; establishing naturalization and bankruptcy laws; coining money; establishing post offices; granting patents and copyrights; constituting courts inferior to the Supreme Court; declaring war; raising and supporting armies and a navy; and making all laws necessary and proper for executing these and other constitutional powers (the Necessary and Proper Clause)."
+  }
+]
